@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #42484e;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background-image: url(helena.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 20px;
+}
+
+nav { padding: 12px; text-align: center; background: #eee; }
+
+main { max-width: 900px; margin: 20px auto; padding: 0 16px; }
+
+section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  background-image: url(victor.jpg);
+  background-position: center;
+  background-repeat: repeat;
+  color: white;
+}
+
+a { color: #0a58ca; }
+img { max-width: 100%; height: auto; border-radius: 6px; }
+.profile { max-width: 220px; display: block; margin: 0 auto; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.gallery figure { margin: 0; }
+.gallery figcaption { text-align: center; font-size: 0.9rem; color: #555; margin-top: 4px; }
+
+.dropdown { position: relative; display: inline-block; }
+.dropbtn { padding: 10px 20px; background: #333; color: white; border: none; cursor: pointer; }
+.dropdown-content {
+  display: none; position: absolute; left: 0;
+  background: #f1f1f1; min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); z-index: 1;
+}
+.dropdown-content a { display: block; padding: 10px 16px; color: black; text-decoration: none; }
+.dropdown-content a:hover { background: #ddd; }
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content { display: block; }
+
+@media (max-width: 600px) {
+  header { padding: 14px; }
+  section { padding: 14px; }
+}
